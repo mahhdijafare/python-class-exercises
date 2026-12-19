@@ -1,0 +1,15 @@
+products = [
+    ("Laptop", 25000000),
+    ("Mouse", 500000),
+    ("Keyboard", 1200000),
+    ("Monitor", 8000000),
+    ("Headphone", 2000000)
+]
+
+sorted_products = sorted(products, key=lambda product: product[1])
+
+print("Products sorted by price:")
+
+for product in sorted_products:
+    print(product[0], ":", product[1])
+    
