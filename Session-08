@@ -1,0 +1,14 @@
+def find_mean(numbers):
+    if len(numbers) == 0:
+        raise ValueError("The numbers list is empty.")
+
+    return sum(numbers) / len(numbers)
+
+
+my_numbers = []
+
+try:
+    print(find_mean(my_numbers))
+
+except ValueError as error:
+    print(f"Error handled: {error}")
